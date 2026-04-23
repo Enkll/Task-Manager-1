@@ -1,0 +1,43 @@
+{
+  "name": "task-manager-mobile",
+  "version": "1.1.0",
+  "description": "Cross-platform task manager with deadline tracking, smart sorting, and visual reminders. Built with React Native and Expo.",
+  "main": "node_modules/expo/AppEntry.js",
+  "author": "Enkll",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enkll/task-manager-mobile"
+  },
+  "homepage": "https://github.com/enkll/task-manager-mobile#readme",
+  "keywords": [
+    "task-manager",
+    "todo",
+    "productivity",
+    "react-native",
+    "expo",
+    "deadline",
+    "reminder"
+  ],
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "eject": "expo eject"
+  },
+  "dependencies": {
+    "expo": "~49.0.0",
+    "expo-status-bar": "~1.6.0",
+    "react": "18.2.0",
+    "react-native": "0.72.0",
+    "@react-native-async-storage/async-storage": "^1.19.0",
+    "@react-navigation/native": "^6.1.7",
+    "@react-navigation/bottom-tabs": "^6.5.8"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.0"
+  },
+  "private": true
+}
